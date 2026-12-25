@@ -1,0 +1,114 @@
+﻿
+=== ПРОПУЩЕННЫЕ ЗНАЧЕНИЯ ===
+Invoice ID                 0
+Branch                     0
+City                       0
+Customer type              0
+Gender                     0
+Product line               0
+Unit price                 0
+Quantity                   0
+Tax 5%                     0
+Total                      0
+Date                       0
+Time                       0
+Payment                    0
+cogs                       0
+gross margin percentage    0
+gross income               0
+Rating                     0
+dtype: int64
+
+=== ПУСТЫЕ СТРОКОВЫЕ ЗНАЧЕНИЯ ===
+Invoice ID: 0
+Branch: 0
+City: 0
+Customer type: 0
+Gender: 0
+Product line: 0
+Date: 0
+Time: 0
+Payment: 0
+
+=== ДУБЛИКАТЫ ===
+Полные дубликаты: 0
+Повторяющиеся Invoice ID: 0
+
+=== НЕКОРРЕКТНЫЕ ЧИСЛОВЫЕ ЗНАЧЕНИЯ ===
+Цена <= 0: 0
+Количество <= 0: 0
+Отрицательная себестоимость: 0
+Отрицательный налог: 0
+Сумма покупки <= 0: 0
+Рейтинг вне диапазона 0-10: 0
+
+=== ДАТЫ И ВРЕМЯ ===
+Некорректные даты: 0
+Некорректное время: 0
+Начало периода: 2019-01-01 00:00:00
+Конец периода: 2019-03-30 00:00:00
+
+=== ФИНАНСОВЫЕ РАСЧЁТЫ ===
+Ошибки расчёта cogs: 0
+Ошибки расчёта налога: 0
+Ошибки расчёта Total: 0
+Расхождения gross income: 0
+Расхождения gross margin percentage: 0
+
+=== СВЯЗЬ ФИЛИАЛОВ И ГОРОДОВ ===
+Branch      City
+     A    Yangon
+     B  Mandalay
+     C Naypyitaw
+
+Количество городов для каждого филиала:
+Branch
+A    1
+B    1
+C    1
+Name: City, dtype: int64
+
+=== КАТЕГОРИАЛЬНЫЕ ЗНАЧЕНИЯ ===
+
+Branch:
+Branch
+A    340
+B    332
+C    328
+Name: count, dtype: int64
+
+City:
+City
+Yangon       340
+Mandalay     332
+Naypyitaw    328
+Name: count, dtype: int64
+
+Customer type:
+Customer type
+Member    501
+Normal    499
+Name: count, dtype: int64
+
+Gender:
+Gender
+Female    501
+Male      499
+Name: count, dtype: int64
+
+Product line:
+Product line
+Fashion accessories       178
+Food and beverages        174
+Electronic accessories    170
+Sports and travel         166
+Home and lifestyle        160
+Health and beauty         152
+Name: count, dtype: int64
+
+Payment:
+Payment
+Ewallet        345
+Cash           344
+Credit card    311
+Name: count, dtype: int64
