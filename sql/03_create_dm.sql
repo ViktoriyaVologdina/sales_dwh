@@ -37,7 +37,7 @@ GROUP BY
     b.branch_code,
     b.city;
 
-    -- Витрина продаж по категориям товаров
+-- Витрина продаж по категориям товаров
 
 CREATE OR REPLACE VIEW dm.sales_by_product AS
 SELECT
@@ -58,7 +58,7 @@ GROUP BY
     p.product_line_id,
     p.product_line_name;
 
-    -- Витрина динамики продаж
+-- Витрина динамики продаж
 
 CREATE OR REPLACE VIEW dm.sales_by_date AS
 SELECT
@@ -89,7 +89,7 @@ GROUP BY
     d.day,
     d.day_of_week;
 
-    -- Витрина анализа покупателей
+-- Витрина анализа покупателей
 
 CREATE OR REPLACE VIEW dm.sales_by_customer AS
 SELECT
@@ -116,7 +116,7 @@ GROUP BY
     g.gender_id,
     g.gender_name;
 
-    -- Витрина анализа способов оплаты
+-- Витрина анализа способов оплаты
 
 CREATE OR REPLACE VIEW dm.sales_by_payment AS
 SELECT
